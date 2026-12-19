@@ -13,7 +13,7 @@ const config = {
   },
 
   url: 'https://a94088.github.io',
-  baseUrl: '/',
+  baseUrl: '/Faroeste-Website/',
 
   organizationName: 'a94088',
   projectName: 'Faroeste-Website',
