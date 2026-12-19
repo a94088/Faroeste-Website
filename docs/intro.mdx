@@ -1,47 +1,50 @@
 ---
 sidebar_position: 1
+title: Introdução
 ---
 
-# Tutorial Intro
+# Bem-vindo ao Faroeste! 🎵
 
-Let's discover **Docusaurus in less than 5 minutes**.
+O **Faroeste** é uma aplicação desenvolvida em Python para gerir uma biblioteca musical e apoiar artistas emergentes.
 
-## Getting Started
+A aplicação permite organizar músicas, criar playlists, pesquisar artistas e consultar toda a informação guardada na biblioteca.
 
-Get started by **creating a new site**.
+## Qual é o objetivo?
 
-Or **try Docusaurus immediately** with **[docusaurus.new](https://docusaurus.new)**.
+O objetivo do Faroeste é facilitar a gestão de uma biblioteca musical através de uma interface simples de linha de comandos.
 
-### What you'll need
+Com esta aplicação, os utilizadores podem organizar a sua coleção musical e consultar facilmente as músicas e os artistas disponíveis.
 
-- [Node.js](https://nodejs.org/en/download/) version 20.0 or above:
-  - When installing Node.js, you are recommended to check all checkboxes related to dependencies.
+## Principais funcionalidades
 
-## Generate a new site
+| Opção | Funcionalidade | Descrição |
+|:---:|---|---|
+| 1 | Ver biblioteca | Apresenta todas as músicas disponíveis. |
+| 2 | Inserir música | Adiciona uma nova música. |
+| 3 | Remover música | Remove uma música pelo título. |
+| 4 | Pesquisar música | Pesquisa pelo título ou artista. |
+| 5 | Criar playlist | Cria uma playlist com músicas existentes. |
+| 6 | Ver playlists | Apresenta as playlists criadas. |
+| 7 | Ver artistas | Mostra os artistas e a quantidade de músicas. |
 
-Generate a new Docusaurus site using the **classic template**.
+## Como está organizado o projeto?
 
-The classic template will automatically be added to your project after you run the command:
+A aplicação está dividida em três ficheiros principais:
 
-```bash
-npm init docusaurus@latest my-website classic
-```
+- `main.py` — contém o menu principal da aplicação.
+- `funcoes.py` — contém a lógica das funcionalidades e a leitura e escrita dos dados.
+- `dados.json` — ficheiro gerado automaticamente para guardar a biblioteca musical e as playlists.
 
-You can type this command into Command Prompt, Powershell, Terminal, or any other integrated terminal of your code editor.
+## Tecnologias utilizadas
 
-The command also installs all necessary dependencies you need to run Docusaurus.
+- **Python:** linguagem utilizada no desenvolvimento da aplicação.
+- **JSON:** formato utilizado para guardar os dados.
+- **Docusaurus:** ferramenta utilizada para criar este website e a documentação.
 
-## Start your site
+:::tip
+Podes utilizar o menu de documentação para conhecer melhor as funcionalidades e aprender a utilizar o Faroeste.
+:::
 
-Run the development server:
+## Explora a documentação
 
-```bash
-cd my-website
-npm run start
-```
-
-The `cd` command changes the directory you're working with. In order to work with your newly created Docusaurus site, you'll need to navigate the terminal there.
-
-The `npm run start` command builds your website locally and serves it through a development server, ready for you to view at http://localhost:3000/.
-
-Open `docs/intro.md` (this page) and edit some lines: the site **reloads automatically** and displays your changes.
+Nas próximas páginas vamos explicar como instalar, executar e utilizar a aplicação Faroeste.
