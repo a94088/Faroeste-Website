@@ -1,23 +1,251 @@
-/**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
- */
 
-.heroBanner {
-  padding: 4rem 0;
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  min-height: 570px;
+  padding: 80px 10%;
+  background: #171717;
+  color: #ffffff;
+}
+
+.heroContent {
+  flex: 1;
+  max-width: 600px;
+}
+
+.eyebrow,
+.sectionHeading > span {
+  color: #d6a75c;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  margin: 22px 0;
+  font-size: clamp(3rem, 6vw, 5rem);
+  line-height: 1.05;
+  font-weight: 800;
+}
+
+.hero h1 span {
+  color: #d6a75c;
+}
+
+.heroContent > p {
+  max-width: 520px;
+  color: #c5c5c5;
+  font-size: 1.15rem;
+  line-height: 1.8;
+}
+
+.heroButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 32px;
+}
+
+.primaryButton,
+.secondaryButton {
+  display: inline-block;
+  padding: 13px 22px;
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.primaryButton {
+  background: #d6a75c;
+  color: #171717;
+}
+
+.primaryButton:hover {
+  background: #efc47e;
+  color: #171717;
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+.secondaryButton {
+  border: 1px solid #777;
+  color: #ffffff;
+}
+
+.secondaryButton:hover {
+  border-color: #d6a75c;
+  color: #d6a75c;
+  text-decoration: none;
+}
+
+.heroVisual {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.musicCard {
+  width: 340px;
+  min-height: 350px;
+  padding: 35px;
+  border: 1px solid #444;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #303030, #1d1d1d);
+  box-shadow: 0 25px 60px #00000066;
+}
+
+.musicSymbol {
+  color: #d6a75c;
+  font-size: 5rem;
+  margin-bottom: 15px;
+}
+
+.musicCard > span {
+  color: #d6a75c;
+  font-size: 0.8rem;
+  letter-spacing: 4px;
+}
+
+.musicCard h2 {
+  margin-top: 15px;
+  color: #ffffff;
+  font-size: 2rem;
+}
+
+.musicCard p {
+  color: #bdbdbd;
+}
+
+.soundBars {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 65px;
+  margin-top: 35px;
+}
+
+.soundBars span {
+  width: 7px;
+  border-radius: 5px;
+  background: #d6a75c;
+}
+
+.features {
+  padding: 90px 10%;
+  background: var(--ifm-background-color);
+}
+
+.sectionHeading {
+  max-width: 650px;
+  margin: 0 auto 50px;
   text-align: center;
-  position: relative;
-  overflow: hidden;
+}
+
+.sectionHeading h2 {
+  margin: 15px 0;
+  font-size: 2.5rem;
+}
+
+.sectionHeading p {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 1.05rem;
+}
+
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.featureCard {
+  padding: 28px 22px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 12px;
+  background: var(--ifm-card-background-color);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.featureCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px #00000015;
+}
+
+.featureIcon {
+  margin-bottom: 18px;
+  font-size: 2.3rem;
+}
+
+.featureCard h3 {
+  font-size: 1.15rem;
+}
+
+.featureCard p {
+  margin-bottom: 0;
+  color: var(--ifm-color-emphasis-700);
+  line-height: 1.7;
+}
+
+.cta {
+  padding: 75px 20px;
+  background: #242424;
+  color: #ffffff;
+  text-align: center;
+}
+
+.cta h2 {
+  color: #ffffff;
+  font-size: 2.2rem;
+}
+
+.cta p {
+  margin: 15px auto 28px;
+  max-width: 600px;
+  color: #cccccc;
 }
 
 @media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 65px 7%;
+  }
+
+  .heroContent {
+    max-width: 100%;
+  }
+
+  .heroContent > p {
+    margin: 0 auto;
+  }
+
+  .heroButtons {
+    justify-content: center;
+  }
+
+  .featureGrid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
-.buttons {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+@media screen and (max-width: 576px) {
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .musicCard {
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .featureGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .features {
+    padding: 65px 7%;
+  }
 }
